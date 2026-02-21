@@ -1,0 +1,143 @@
+body { font-family: Arial; background: #b10e0e; }
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: #54c0ba;
+}
+
+.navbar a { margin: 0 10px; text-decoration: none; }
+
+.hero {
+  padding: 80px;
+  text-align: center;
+}
+
+.form-box, .page, .dashboard {
+  background: #fff;
+  margin: 40px auto;
+  padding: 20px;
+  width: 60%;
+}
+
+.card {
+  display: inline-block;
+  margin: 10px;
+  padding: 15px;
+  background: #1e8c90;
+}
+
+.tag {
+  background: #cec4bf;
+  padding: 5px;
+  margin: 5px;
+}
+
+.chat-box {
+  border: 1px solid #d67b7b;
+  padding: 10px;
+}
+
+body {
+  background-color: rgb(224, 182, 139);
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f2f2f2;
+}
+
+/* NAVBAR */
+.navbar {
+  background: #fff;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+  color: #e74c3c;
+}
+
+.nav-links a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #555;
+}
+
+/* PAGE */
+.page {
+  width: 90%;
+  margin: 30px auto;
+}
+
+/* DASHBOARD */
+.card-row {
+  display: flex;
+  gap: 20px;
+}
+
+.dashboard-card {
+  background: #a059a4;
+  padding: 20px;
+  width: 23%;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(195, 185, 185, 0.1);
+}
+
+.dashboard-card button {
+  border: 1px solid #e74c3c;
+  background: none;
+  color: #e74c3c;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+/* PROFILE */
+.profile-box {
+  margin-top: 30px;
+  background: #fff;
+  padding: 25px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* SKILLS */
+.skills span {
+  border: 1px solid #e74c3c;
+  color: #e74c3c;
+  padding: 4px 10px;
+  border-radius: 20px;
+  margin-right: 10px;
+  font-size: 13px;
+}
+
+/* PROJECTS */
+.projects-layout {
+  display: flex;
+  gap: 20px;
+}
+
+.filters {
+  width: 20%;
+  background: #fff;
+  padding: 20px;
+}
+
+.project-card {
+  background: #fff;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* APPLICATION */
+.application-card {
+  display: flex;
+  justify-content: space-between;
+  background: #62b4b4;
+  padding: 20px;
+  margin-bottom: 20px;
+}

@@ -1,0 +1,29 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2cc7b2;
+  padding: 15px 25px;
+}
+
+.navbar h3 {
+  color: #c43e3e;
+}
+
+.navbar a {
+  color: #3163c6;
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  color: #38bdf8;
+}
+
+.navbar button {
+  background-color: crimson;
+  color: rgb(105, 94, 162);
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+}
